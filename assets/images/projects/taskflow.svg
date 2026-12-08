@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="TaskFlow REST API preview">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07231C"/>
+      <stop offset="0.5" stop-color="#0A1520"/>
+      <stop offset="1" stop-color="#080B14"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="0.15" cy="0.9" r="0.8">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg4)"/>
+  <rect width="1200" height="675" fill="url(#glow4)"/>
+
+  <rect x="60" y="54" width="1080" height="567" rx="18" fill="#070C12" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <rect x="60" y="54" width="1080" height="52" rx="18" fill="#FFFFFF" fill-opacity="0.03"/>
+  <circle cx="92" cy="80" r="6" fill="#F87171" fill-opacity="0.7"/>
+  <circle cx="114" cy="80" r="6" fill="#FBBF24" fill-opacity="0.7"/>
+  <circle cx="136" cy="80" r="6" fill="#34D399" fill-opacity="0.7"/>
+  <rect x="170" y="72" width="180" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.07"/>
+
+  <!-- method + endpoint -->
+  <rect x="100" y="134" width="86" height="34" rx="8" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.45"/>
+  <text x="118" y="156" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#34D399">POST</text>
+  <text x="204" y="157" font-family="Consolas, monospace" font-size="17" fill="#E4E4EE">/api/v1/auth/login</text>
+  <text x="100" y="196" font-family="Consolas, monospace" font-size="13" fill="#5F7285">Content-Type: application/json</text>
+
+  <!-- request body -->
+  <rect x="100" y="216" width="480" height="300" rx="14" fill="#FFFFFF" fill-opacity="0.022" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <text x="122" y="246" font-family="Consolas, monospace" font-size="12" fill="#5F7285">REQUEST</text>
+  <g font-family="Consolas, monospace" font-size="14">
+    <text x="122" y="282" fill="#7DD3FC">{</text>
+    <text x="142" y="308" fill="#A78BFA">"email"</text><text x="212" y="308" fill="#94A3B8">:</text><text x="226" y="308" fill="#86EFAC">"abdul@example.com"</text><text x="400" y="308" fill="#94A3B8">,</text>
+    <text x="142" y="334" fill="#A78BFA">"password"</text><text x="238" y="334" fill="#94A3B8">:</text><text x="252" y="334" fill="#86EFAC">"••••••••"</text>
+    <text x="122" y="360" fill="#7DD3FC">}</text>
+  </g>
+
+  <text x="122" y="404" font-family="Consolas, monospace" font-size="12" fill="#5F7285">HEADERS</text>
+  <rect x="122" y="418" width="200" height="30" rx="7" fill="#FFFFFF" fill-opacity="0.04"/>
+  <text x="136" y="438" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">Authorization: Bearer …</text>
+  <rect x="334" y="418" width="112" height="30" rx="7" fill="#FFFFFF" fill-opacity="0.04"/>
+  <text x="348" y="438" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">JWT · RS256</text>
+
+  <rect x="122" y="466" width="140" height="30" rx="15" fill="url(#green)" fill-opacity="0.85"/>
+  <text x="150" y="486" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#052E22">SEND</text>
+
+  <!-- response -->
+  <rect x="612" y="216" width="496" height="300" rx="14" fill="#FFFFFF" fill-opacity="0.022" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <rect x="632" y="232" width="70" height="24" rx="6" fill="#34D399" fill-opacity="0.18"/>
+  <text x="644" y="249" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#34D399">200 OK</text>
+  <text x="716" y="249" font-family="Consolas, monospace" font-size="12" fill="#5F7285">38 ms</text>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <text x="632" y="290" fill="#7DD3FC">{</text>
+    <text x="650" y="314" fill="#A78BFA">"success"</text><text x="732" y="314" fill="#94A3B8">:</text><text x="746" y="314" fill="#FBBF24">true</text><text x="778" y="314" fill="#94A3B8">,</text>
+    <text x="650" y="338" fill="#A78BFA">"token"</text><text x="714" y="338" fill="#94A3B8">:</text><text x="728" y="338" fill="#86EFAC">"eyJhbGciOiJIUzI1NiJ9…"</text><text x="930" y="338" fill="#94A3B8">,</text>
+    <text x="650" y="362" fill="#A78BFA">"user"</text><text x="706" y="362" fill="#94A3B8">: {</text>
+    <text x="668" y="386" fill="#A78BFA">"role"</text><text x="722" y="386" fill="#94A3B8">:</text><text x="736" y="386" fill="#86EFAC">"admin"</text>
+    <text x="706" y="410" fill="#94A3B8">}</text>
+    <text x="632" y="434" fill="#7DD3FC">}</text>
+  </g>
+
+  <!-- endpoints list -->
+  <g>
+    <rect x="632" y="452" width="140" height="26" rx="6" fill="#34D399" fill-opacity="0.12"/>
+    <text x="646" y="470" font-family="Consolas, monospace" font-size="11" fill="#34D399">GET  /tasks</text>
+    <rect x="784" y="452" width="150" height="26" rx="6" fill="#FBBF24" fill-opacity="0.12"/>
+    <text x="798" y="470" font-family="Consolas, monospace" font-size="11" fill="#FBBF24">POST /tasks</text>
+    <rect x="946" y="452" width="142" height="26" rx="6" fill="#F87171" fill-opacity="0.12"/>
+    <text x="960" y="470" font-family="Consolas, monospace" font-size="11" fill="#F87171">DEL  /tasks/:id</text>
+  </g>
+
+  <!-- bottom stack line -->
+  <text x="100" y="566" font-family="Consolas, monospace" font-size="12" fill="#3F5566">node · express · mongodb · jwt · multer · nodemailer · rate-limit</text>
+</svg>
